@@ -1,4 +1,4 @@
-# depot-tracker-utility# Depot Tracker Utility (ETS2 & ATS)
+Depot Tracker Utility (ETS2 & ATS)
 
 A free, standalone Windows utility for tracking save-syncing, depots, and map DLC completion in **Euro Truck Simulator 2** and **American Truck Simulator** without needing game mods or plugins.
 
